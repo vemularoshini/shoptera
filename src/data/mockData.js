@@ -2,12 +2,9 @@
 export const navCategories = [
   { id: 'all', name: 'All' },
   { id: 'clothes', name: 'Women' },
-  { id: 'mens', name: 'Men' },
-  { id: 'kids', name: 'Kids' },
   { id: 'footwear', name: 'Footwear' },
   { id: 'jewellery', name: 'Jewellery' },
   { id: 'bags', name: 'Bags' },
-  { id: 'beauty', name: 'Beauty' },
   { id: 'watches', name: 'Watches' },
 ];
 
